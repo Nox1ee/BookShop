@@ -1,0 +1,63 @@
+@mixin reset-link {
+    color: var(--color-gray);
+    
+    &,
+    &:hover {
+        color: var(--color-black);
+        text-decoration: none;
+    }
+}
+
+@mixin reset-button {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin purple-button {
+    width: 176px;
+    height: 45px;
+
+    margin: 0 auto;
+
+    display: block;
+    
+    background: transparent;
+    color: var(--color-purple);
+
+    font-family: var(--font-family-base);
+    font-weight: 700;
+    font-size: 0.5rem;
+    text-transform: uppercase;
+
+    border: 1px solid var(--color-purple);
+
+    cursor: pointer;
+}
+
+@mixin disableTextSelection {
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* IE 10+ */
+    user-select: none; /* Default */
+}
+
+@mixin hover {
+    @media (hover: hover) {
+        &:hover {
+            @content;
+        }
+    }
+
+    @media (hover: none) {
+        &:active {
+            @content;
+        }
+    }
+}

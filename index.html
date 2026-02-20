@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshop</title>
+    <link rel="stylesheet" href="./output/main.css">
+    <link type="image/png" sizes="32x32" rel="icon" href="./img/book.png">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="header__logo">
+                    <a href="#" class="logo">Bookshop</a>
+                </div>
+                <div class="header__nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">books</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">audiobooks</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Stationery & gifts</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="header__buttons">
+                    <a href="" class="header__buttons-item">
+                        <img src="./img/user.svg" alt="user" class="icons__item">
+                    </a>
+                    <a href="" class="header__buttons-item">
+                        <img src="./img/search.svg" alt="search" class="icons__item">
+                    </a>
+                    <a href="" class="header__buttons-item">
+                        <img src="./img/shop bag.svg" alt="shop-bag" class="icons__item">
+                        <span id="cart-count">0</span>
+                    </a>
+                </div>
+                <button class="header__burger-button">☰</button> 
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="main__slider">
+                <div class="main__slider-images">
+                    <a class="main__slider-color-block purple" href="#">
+                        <span>Change old book on new</span>
+                        <img src="./img/arrow.svg" alt="arrow">
+                    </a>
+                    <a class="main__slider-color-block pink" href="#">
+                        <span>top 100 books 2022</span>
+                        <img src="./img/arrow.svg" alt="arrow">
+                    </a>
+                </div>
+                <div class="main__slider-dots"></div>
+            </div>
+            <section class="main__books">
+                <div class="books__categories">
+                    <ul class="books__categories-list">
+                        <li class="books__categories-item active">Architecture</li>
+                        <li class="books__categories-item">Art & Fashion</li>
+                        <li class="books__categories-item">Biography</li>
+                        <li class="books__categories-item">Business</li>
+                        <li class="books__categories-item">Crafts & Hobbies</li>
+                        <li class="books__categories-item">Drama</li>
+                        <li class="books__categories-item">Fiction</li>
+                        <li class="books__categories-item">Food & Drink</li>
+                        <li class="books__categories-item">Health & Wellbeing</li>
+                        <li class="books__categories-item">History & Politics</li>
+                        <li class="books__categories-item">Humor</li>
+                        <li class="books__categories-item">Poetry</li>
+                        <li class="books__categories-item">Psychology</li>
+                        <li class="books__categories-item">Science</li>
+                        <li class="books__categories-item">Technology</li>
+                        <li class="books__categories-item">Travel & Maps</li>
+                    </ul>
+                </div>
+                <div class="books__list"></div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+
+        </div>
+    </footer>
+    <script src="./output/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+.header {
+    @include disableTextSelection;
+
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+
+    background: #ffffff;
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        height: 116px;
+
+        width: 100%;
+        z-index: 100;
+
+        @include desktop {
+            height: 80px;
+        }
+
+        @include tablet {
+            height: 60px;
+        }
+    }
+
+    &__logo {
+        .logo {
+            color: var(--color-black);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+    }
+
+    &__nav {
+        .nav-list {
+            display: flex;
+            gap: 40px;
+
+            @include tablet {
+                gap: 20px;
+            }
+
+            @include mobile {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background: #FFF;
+                transition: right 0.3s;
+                z-index: 1000;
+                padding-top: 60px;
+                flex-direction: column;
+            }
+            
+            .nav-link {
+                color: var(--color-gray);
+                font-size: 0.625rem;
+                font-weight: 900;
+                text-transform: uppercase;
+
+                cursor: pointer;
+
+                @include hover {
+                    color: var(--color-black);
+                }
+
+                @include mobile {
+                    font-size: 0.875rem;
+                }
+            }
+
+            &.active {
+                right: 0;
+                
+                gap: 60px;
+
+                background: var(--color-gray-alt);
+
+                padding: 100px 35px;
+            }
+        }
+    }
+
+    &__burger-button {
+        @include reset-button;
+        position: relative;
+        display: none;
+
+        color: var(--color-gray);
+
+
+        z-index: 1001;
+
+        @include hover {
+            color: var(--color-black);
+        }
+
+        @include mobile {
+            display: block;
+        }
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 40px;
+
+        z-index: 1000;
+
+        @include tablet {
+            gap: 20px;
+        }
+        
+        @include mobile {
+            margin-left: 90px;
+        }
+
+        &-item {
+            position: relative;
+            display: inline-block;
+
+            #cart-count {
+                position: absolute;
+                top: 7px;
+                right: -4px;
+
+                background-color: red;
+                color: white;
+                
+                border-radius: 50%;
+
+                width: 13px;
+                height: 13px;
+
+                font-size: 0.625rem;
+
+                text-align: center;
+                align-content: center;
+
+                display: none; 
+            }
+        }
+    }
+}

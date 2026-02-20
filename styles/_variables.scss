@@ -1,0 +1,19 @@
+:root {
+    --color-black: #1C2A39;
+    --color-gray: #5C6A79;
+    --color-purple: #4C3DB2;
+    --color-purple-alt: #9E98DC;
+    --color-gray-alt: #EEEDF5;
+    --color-pink: #FF8FE6;
+
+    --font-family-base: "Montserrat", sans-serif;
+    --font-family-second: "Open Sans", sans-serif;
+
+    --border: 1px solid var(--color-blue);
+    --border-active: 1px solid var(--color-gray-alt);
+
+    --shadow: 0px 24px 36px 0px #35315447;
+
+    --container-width: 1120px;
+    --container-padding-x: 20px;
+}

@@ -1,0 +1,146 @@
+.main__books {
+    margin-top: 105px;
+
+    position: relative;
+
+    button {
+        @include disableTextSelection;
+    }
+
+    @include desktop {
+        margin-top: 50px;
+    }
+
+    @include mobile {
+        margin-top: 25px;
+    }
+
+    .books__categories {
+        background: #EFEEF6;
+
+        width: 416px;
+        height: 710px;
+
+        position: absolute;
+
+        top: 0px;
+        left: -160px;
+
+        padding: 45px 0px 0px 160px;
+    
+        z-index: 1;
+
+        @include desktop {
+            width: 270px;
+
+            left: -20px;
+
+            padding: 45px 0px 0px 40px;
+        }
+
+        @include tablet {
+            width: 230px;
+        }
+
+        @include mobile {
+            position: relative;
+
+            width: 100%;
+            height: 100%;
+
+            padding: 0px;
+
+            top: 0;
+            left: 0;
+
+            background: #FFF;
+        }
+
+        &-list {
+            display: flex;
+            flex-direction: column;
+            gap: 23px;
+
+            padding-inline-start: 0px;
+
+            @include mobile {
+                flex-direction: row;
+                align-items: center;
+
+                white-space: nowrap;                /* Элементы не переносятся на новую строку */
+                overflow-x: auto;                   /* Появляется прокрутка, если контент не влезает */
+                overflow-y: hidden;                 /* Скрываем вертикальную прокрутку */
+                -webkit-overflow-scrolling: touch;  /* Плавный свайп на iOS */
+
+                margin: 0;
+                padding: 0;
+                
+                height: 50px;
+
+
+                /* Скрытие полосы прокрутки */
+                &::-webkit-scrollbar { /* Для Chrome, Safari и Opera */
+                    display: none;
+                }
+
+                -ms-overflow-style: none;  /* Для IE и Edge */
+                scrollbar-width: none;     /* Для Firefox */
+            }
+        }
+
+        &-item {
+            @include disableTextSelection;
+
+            font-size: 0.75rem;
+            font-weight: 500;
+
+            color: var(--color-gray);
+
+            cursor: pointer;
+
+            position: relative;
+
+            @include hover {
+                color: var(--color-black);
+                font-weight: 600;
+                transition: 0.1s ease;
+            }
+
+            @include mobile {
+                display: block;
+            }
+
+            &.active {
+                font-size: 1rem;
+                font-weight: 700;
+
+                color: var(--color-black);
+
+                &::before {
+                    content: "•";
+                    color: #756AD3;
+                    display: inline-block;
+                    font-size: 1.25rem;
+                    width: 0.75rem; /* Ширина для выравнивания */
+                    margin-left: -0.75rem;
+                }
+
+                @include mobile {
+                    &::before {
+                        content: none;
+                    }
+                }
+            }
+        }
+
+        &-link {
+            color: inherit;
+        }
+    }
+
+    .books__loadMore-button {
+        @include purple-button;
+
+        margin-top: 96px;
+    }
+}

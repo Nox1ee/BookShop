@@ -1,0 +1,16 @@
+@import 
+    'normalize',
+    'variables',
+    'utils',
+    'mixins',
+    'global',
+    'media',
+    'fonts';
+
+@import 
+    './blocks/header',
+    './blocks/slider',
+    './blocks/books',
+    './blocks/books-list';
+
+
